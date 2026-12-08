@@ -1,0 +1,13 @@
+{
+  "name": "froala-5.6.1-encoded-colon-bypass",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public follow-up PoC for the Froala Editor 5.6.1 encoded-colon iframe URL bypass",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
