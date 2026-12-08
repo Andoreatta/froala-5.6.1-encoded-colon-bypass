@@ -7,7 +7,7 @@
 **Class:** Stored and DOM-based XSS, CWE-79  
 **Affected:** Froala Editor 5.6.1 follow-up  
 **Credit:** Lucas Andreatta  
-**CVE status:** follow-up CVE pending
+**CVE status:** vendor acknowledged; CVE request submitted; ID pending
 
 ## Summary
 
@@ -34,6 +34,8 @@ The encoded value survives sanitization and is then converted back to `javascrip
 5. `html.set()` applies `replace(/%3A\/\//g, "://")` after sanitization, reconstructing the dangerous URL, then assigns it via `innerHTML`.
 
 This is a sanitize-then-mutate ordering flaw: the final string is never re-validated.
+
+In the public PoC's top-level iframe context, `top` and `parent` both resolve to the ticket page. The live comparison uses `top` for the encoded payload and `parent` for the original payload only to keep their markers distinct; both forms reach the same origin.
 
 ## Verified behavior
 
