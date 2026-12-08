@@ -77,6 +77,8 @@ The page loads pinned Froala 5.6.1 and DOMPurify 3.5.0 from jsDelivr. Froala is 
 - `?dp=on` — DOMPurify 3.5.0 supplied through `editor.opts.DOMPurify`
 - `?dp=off` — no DOMPurify
 
+The comparison auto-runs and includes **Run both again** and **Reset** controls for repeated demonstrations.
+
 ### License note
 
 No Froala license key is configured. The licensing notice does not disable editor initialization or `html.set()`. Both test cases run with `htmlExecuteScripts: false`.
